@@ -1,0 +1,47 @@
+{
+  "contacts": [],
+  "chatSessions": [
+    {
+      "id": "26732959-2a61-43e4-b2a2-b1caae7b1dfd",
+      "message": "what is she doing now",
+      "reply": "Umme is currently pursuing a Bachelor of Computer Applications at Kristu Jayanti University. She is in her study duration from May 2025 to August 2028 and currently holds a CGPA of 7.5 in the 1st semester.",
+      "createdAt": "2026-03-30T17:28:01.518Z"
+    },
+    {
+      "id": "03932779-83eb-4fc1-81a6-40060ab7f352",
+      "message": "her skills",
+      "reply": "Umme's skills include HTML, CSS, JavaScript, Git & GitHub, Responsive Design, and she is a beginner in Node.js. She enjoys practical work to continually improve her abilities.",
+      "createdAt": "2026-03-30T17:27:49.249Z"
+    },
+    {
+      "id": "12d5d425-d05d-47f1-92d6-5078c91cf64f",
+      "message": "what is she doing now",
+      "reply": "Umme is currently pursuing a Bachelor of Computer Applications at Kristu Jayanti University. She is passionate about becoming a front-end developer and is continuously improving her skills in HTML, CSS, JavaScript, and more.",
+      "createdAt": "2026-03-30T17:03:02.522Z"
+    },
+    {
+      "id": "d4271036-4e85-4a04-8ea3-1ca194675473",
+      "message": "who is umme",
+      "reply": "Umme Kulsum Khanum is an aspiring front-end developer currently pursuing a Bachelor of Computer Applications at Kristu Jayanti University. She is consistent, curious, and focused on improving her skills through practical work.",
+      "createdAt": "2026-03-30T16:52:00.575Z"
+    },
+    {
+      "id": "97e6f40b-8bb2-4745-9ae5-3fce4b566e0b",
+      "message": "whats the 2nd puc marks",
+      "reply": "Umme Kulsum Khanum scored 66.67% in her 2nd PUC (PCMB) at Mount Carmel PU College.",
+      "createdAt": "2026-03-30T16:47:38.217Z"
+    },
+    {
+      "id": "0666530d-3a57-4298-95cc-c5eaaeef0bd5",
+      "message": "who are you",
+      "reply": "I am an AI profile guide for Umme Kulsum Khanum, here to provide information about her studies, skills, projects, and more. Feel free to ask any questions you have!",
+      "createdAt": "2026-03-30T16:46:59.616Z"
+    },
+    {
+      "id": "51bddeb1-e48d-4c74-8ec2-21ca45e695a0",
+      "message": "what is umme doing now",
+      "reply": "Umme Kulsum Khanum is currently pursuing a Bachelor of Computer Applications at Kristu Jayanti University.",
+      "createdAt": "2026-03-30T16:46:44.240Z"
+    }
+  ]
+}

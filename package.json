@@ -1,0 +1,19 @@
+{
+  "name": "ukkportt-back",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Backend API for the FutureFrame portfolio chatbot, contact form, and workflow endpoints.",
+  "scripts": {
+    "dev": "node server/ollama-server.mjs",
+    "start": "node server/ollama-server.mjs",
+    "start:api": "node server/ollama-server.mjs",
+    "check": "node --check server/ollama-server.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "pg": "^8.20.0"
+  }
+}
